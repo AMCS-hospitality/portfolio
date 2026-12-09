@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arris Malinay, LPT | Hospitality &amp; Guest Experience Support</title>
+  <!-- Google Fonts: Cormorant Garamond (Headings) & Montserrat + Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            evergreen: '#243B40',
+            sand: '#E9E2D5',
+            ivory: '#F8F6F0',
+            bronze: '#A68B6B',
+            charcoal: '#333735',
+            sage: '#B9C4B8',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Montserrat', 'Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #F8F6F0;
+      color: #333735;
+      font-family: 'Montserrat', 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    h1, h2, h3, .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .editorial-card {
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .editorial-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 36px -14px rgba(36, 59, 64, 0.14);
+      border-color: #A68B6B;
+    }
+    .hairline-rule {
+      border-color: rgba(36, 59, 64, 0.14);
+    }
+  </style>
+</head>
+<body class="bg-ivory text-charcoal antialiased selection:bg-sand selection:text-evergreen">
+
+  <!-- Sticky Top Navigation -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b hairline-rule">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-10 h-20 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3.5 text-evergreen">
+        <span class="w-10 h-10 rounded-xl bg-evergreen text-ivory border border-bronze/50 flex items-center justify-center font-editorial font-semibold text-base tracking-widest">
+          AM
+        </span>
+        <div>
+          <span class="block font-editorial font-bold text-lg sm:text-xl leading-none tracking-tight text-evergreen">
+            Arris Malinay, LPT
+          </span>
+          <span class="block text-[10px] uppercase tracking-[0.18em] font-medium text-bronze mt-1">
+            Hospitality &amp; Guest Experience Support
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-[11px] uppercase tracking-[0.14em] font-semibold text-charcoal/80">
+        <a href="#outcomes" class="hover:text-evergreen transition-colors">Proven Results</a>
+        <a href="#scope" class="hover:text-evergreen transition-colors">Role Scope</a>
+        <a href="#stack" class="hover:text-evergreen transition-colors">Tech Stack (17)</a>
+        <a href="#cases" class="hover:text-evergreen transition-colors">Case Studies</a>
+        <a href="#playbook" class="hover:text-evergreen transition-colors">SOP Playbook</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button type="button" onclick="openBookingModal()" class="px-5 py-2.5 rounded-xl bg-evergreen text-ivory border border-evergreen hover:bg-evergreen/90 text-xs font-semibold tracking-wide transition-colors">
+          Book 15-Min Call
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Hero Section (Deep Evergreen + Warm Sand & Muted Bronze Accents) -->
+  <section id="top" class="bg-evergreen text-ivory border-b border-bronze/25">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-10 py-14 sm:py-20 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <!-- Left Column -->
+      <div class="lg:col-span-7 space-y-7">
+        <div class="space-y-3">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-ivory/10 border border-bronze/40 text-sand text-[11px] uppercase tracking-[0.16em] font-medium">
+            <span class="w-1.5 h-1.5 rounded-full bg-bronze"></span>
+            Behind Every Seamless Stay &bull; 200+ Multi-Unit Portfolio Experience
+          </div>
+          <p class="text-xs uppercase tracking-[0.2em] text-sage font-medium">
+            Arris Malinay &bull; 32+ Night Stays &amp; Multi-Channel Guest Operations
+          </p>
+        </div>
+
+        <h1 class="font-editorial text-4xl sm:text-5xl lg:text-[3.4rem] font-semibold tracking-tight leading-[1.12] text-ivory">
+          Hospitality-grade guest operations that keep <span class="italic text-sand">32+ night stays</span> seamless from inquiry to check-out.
+        </h1>
+
+        <p class="text-sand/90 text-sm sm:text-base leading-relaxed max-w-2xl font-normal">
+          I'm <strong class="text-ivory font-semibold">Arris Malinay, LPT</strong>, an independent Hospitality &amp; Guest Experience Support specialist experienced across <strong class="text-ivory font-semibold">200+ multi-unit buildings</strong> in multiple locations&mdash;handling reservations management, customer support, PM communications, OTA listing onboarding, and listing QA across unified inboxes, PMS calendars, and structured shift handovers.
+        </p>
+
+        <!-- Core Service Pillars Strip -->
+        <div class="flex flex-wrap gap-2 pt-0.5">
+          <span class="px-3 py-1 rounded-lg bg-ivory/5 border border-ivory/15 text-[11px] text-sand tracking-wide">Reservations Management</span>
+          <span class="px-3 py-1 rounded-lg bg-ivory/5 border border-ivory/15 text-[11px] text-sand tracking-wide">Guest Experience &amp; Customer Support</span>
+          <span class="px-3 py-1 rounded-lg bg-ivory/5 border border-ivory/15 text-[11px] text-sand tracking-wide">Hospitality Operations Support</span>
+          <span class="px-3 py-1 rounded-lg bg-ivory/5 border border-ivory/15 text-[11px] text-sand tracking-wide">PM &amp; OTA Support</span>
+          <span class="px-3 py-1 rounded-lg bg-ivory/5 border border-ivory/15 text-[11px] text-sand tracking-wide">Listing Support &amp; QA</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-4 pt-1">
+          <button type="button" onclick="openBookingModal()" class="px-6 py-3.5 rounded-xl bg-bronze hover:bg-bronze/90 text-ivory font-semibold text-xs uppercase tracking-[0.12em] transition-colors">
+            Book a 15-Minute Intro Call
+          </button>
+          <a href="#cases" class="px-6 py-3.5 rounded-xl bg-transparent hover:bg-ivory/10 border border-sand/40 text-sand font-semibold text-xs uppercase tracking-[0.12em] transition-colors">
+            Review Case Studies
+          </a>
+        </div>
+
+        <!-- Trust Highlights -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-5 pt-6 border-t border-ivory/15">
+          <div>
+            <div class="font-editorial text-3xl sm:text-4xl font-semibold text-ivory">200+</div>
+            <div class="text-[11px] text-sage mt-1 tracking-wide">Multi-Unit Portfolio Scale</div>
+          </div>
+          <div>
+            <div class="font-editorial text-3xl sm:text-4xl font-semibold text-sand">95%+</div>
+            <div class="text-[11px] text-sage mt-1 tracking-wide">Guest Satisfaction (CSAT)</div>
+          </div>
+          <div>
+            <div class="font-editorial text-3xl sm:text-4xl font-semibold text-ivory">44 Units</div>
+            <div class="text-[11px] text-sage mt-1 tracking-wide">Listing QA &amp; Content Audits</div>
+          </div>
+          <div>
+            <div class="font-editorial text-3xl sm:text-4xl font-semibold text-sand">17 Tools</div>
+            <div class="text-[11px] text-sage mt-1 tracking-wide">PMS, Inbox &amp; OTA Stack</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: 1-Minute In-Page Video Intro Card -->
+      <div class="lg:col-span-5">
+        <div class="bg-ivory text-charcoal rounded-3xl border border-bronze/40 p-5 sm:p-6 shadow-2xl space-y-4">
+          <div class="flex items-center justify-between border-b hairline-rule pb-3">
+            <span class="text-[11px] font-semibold uppercase tracking-[0.16em] text-bronze">1-Minute Introduction</span>
+            <span class="text-[11px] font-medium text-evergreen bg-sand px-3 py-1 rounded-full">In-Page Player</span>
+          </div>
+
+          <div class="relative rounded-2xl overflow-hidden bg-evergreen aspect-video border border-evergreen/20 flex items-center justify-center">
+            <video id="intro-video-player" class="w-full h-full object-cover hidden" controls playsinline preload="metadata">
+              <source src="intro.mp4" type="video/mp4" />
+            </video>
+
+            <!-- Clean Placeholder until intro.mp4 is added -->
+            <div id="video-placeholder" class="p-6 text-center space-y-3.5">
+              <div class="w-12 h-12 rounded-full bg-ivory/10 border border-bronze/60 text-sand flex items-center justify-center mx-auto">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div class="space-y-1">
+                <p class="font-editorial text-lg font-semibold text-ivory">1-Minute Intro from Arris Malinay, LPT</p>
+                <p class="text-xs text-sand/85 max-w-xs mx-auto leading-relaxed">
+                  Plays right inside this page (no external redirect). Ready once <code class="text-sand underline decoration-bronze">intro.mp4</code> is uploaded.
+                </p>
+              </div>
+              <button type="button" onclick="openBookingModal()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-bronze/25 hover:bg-bronze/40 border border-bronze/50 text-ivory text-xs font-medium tracking-wide transition-colors">
+                Or Book a Live 15-Min Intro &rarr;
+              </button>
+            </div>
+          </div>
+
+          <p class="text-xs text-charcoal/80 leading-relaxed">
+            Focused on calm guest communication, accurate calendar &amp; payment checks, OTA listing quality, and clear cross-shift documentation.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Container -->
+  <main class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-10 py-20 space-y-24">
+
+    <!-- Outcomes Banner -->
+    <section id="outcomes" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white/80 rounded-2xl border hairline-rule p-6 flex items-start gap-4">
+        <div class="w-10 h-10 rounded-xl bg-sand text-evergreen border border-bronze/30 flex items-center justify-center font-editorial font-bold text-base shrink-0">
+          01
+        </div>
+        <div>
+          <h2 class="font-editorial text-xl font-bold text-evergreen">Zero Double-Booking Surprises</h2>
+          <p class="text-xs text-charcoal/80 mt-1.5 leading-relaxed">
+            Night-by-night PMS calendar verification and inventory board reconciliation before quoting 32+ night extensions.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white/80 rounded-2xl border hairline-rule p-6 flex items-start gap-4">
+        <div class="w-10 h-10 rounded-xl bg-sand text-evergreen border border-bronze/30 flex items-center justify-center font-editorial font-bold text-base shrink-0">
+          02
+        </div>
+        <div>
+          <h2 class="font-editorial text-xl font-bold text-evergreen">Smooth Pre-Arrival &amp; Check-In</h2>
+          <p class="text-xs text-charcoal/80 mt-1.5 leading-relaxed">
+            Proactive pre-check-in form follow-ups, cleared payment verification, and arrival-day instruction checks.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white/80 rounded-2xl border hairline-rule p-6 flex items-start gap-4">
+        <div class="w-10 h-10 rounded-xl bg-sand text-evergreen border border-bronze/30 flex items-center justify-center font-editorial font-bold text-base shrink-0">
+          03
+        </div>
+        <div>
+          <h2 class="font-editorial text-xl font-bold text-evergreen">Accountable Shift Handovers</h2>
+          <p class="text-xs text-charcoal/80 mt-1.5 leading-relaxed">
+            Single-source-of-truth ticket hygiene with clear blocker tags and weekend vs. weekday escalation boundaries.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Role Scope -->
+    <section id="scope" class="space-y-10">
+      <div class="max-w-2xl space-y-2.5">
+        <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-bronze">Core Role Scope</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-evergreen tracking-tight">
+          How I Support Your Rental Operations
+        </h2>
+        <p class="text-sm text-charcoal/80 leading-relaxed">
+          Hands-on daily execution across reservations management, guest communications, PM coordination, OTA listing onboarding and QA, and living SOPs&mdash;escalating policy or pricing approvals cleanly to your leads.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+        <!-- Card 1 -->
+        <div class="bg-white/90 rounded-3xl border hairline-rule p-7 editorial-card space-y-4">
+          <div class="inline-flex items-center px-3 py-1 rounded-lg bg-sand text-evergreen text-[11px] uppercase tracking-wider font-semibold">
+            Guest Experience &amp; De-Escalation
+          </div>
+          <h3 class="font-editorial text-2xl font-bold text-evergreen">Multi-Channel Inbox &amp; Live Stay Care</h3>
+          <p class="text-xs sm:text-sm text-charcoal/80 leading-relaxed">
+            Responsive, empathetic communication across Airbnb, Booking.com, Vrbo, Blueground, and unified guest inboxes.
+          </p>
+          <ul class="space-y-2.5 text-xs text-charcoal/85 pt-3 border-t hairline-rule">
+            <li class="flex items-start gap-2.5">
+              <span class="text-bronze font-bold">&#10003;</span>
+              <span>Pre-booking inquiry handling, reservations management, stay alterations, and extension coordination</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-bronze font-bold">&#10003;</span>
+              <span>Structured PM communications and escalation tickets with unit details, evidence, and clear next actions</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-bronze font-bold">&#10003;</span>
+              <span>Calm de-escalation for lockouts, Wi-Fi/HVAC disruptions, and maintenance dispatch</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white/90 rounded-3xl border hairline-rule p-7 editorial-card space-y-4">
+          <div class="inline-flex items-center px-3 py-1 rounded-lg bg-sage/35 text-evergreen text-[11px] uppercase tracking-wider font-semibold">
+            Pre-Arrival, Calendar &amp; Listing QA
+          </div>
+          <h3 class="font-editorial text-2xl font-bold text-evergreen">Reservation Readiness &amp; OTA Listing Support</h3>
+          <p class="text-xs sm:text-sm text-charcoal/80 leading-relaxed">
+            Detail-oriented verification before check-in day and across OTA channels (mainly Booking.com and Airbnb) so access instructions, payments, and listing details stay aligned.
+          </p>
+          <ul class="space-y-2.5 text-xs text-charcoal/85 pt-3 border-t hairline-rule">
+            <li class="flex items-start gap-2.5">
+              <span class="text-bronze font-bold">&#10003;</span>
+              <span>Pre-check-in form tracking, arrival-day reminders, and on-site key/code handoffs</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-bronze font-bold">&#10003;</span>
+              <span>Payment log verification (cleared status, timestamp, and transaction reference)</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-bronze font-bold">&#10003;</span>
+              <span>Listing properties in OTAs and multi-listing quality audits across 44+ units (and 200+ multi-unit building portfolios) for amenities, access notes, and rules</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white/90 rounded-3xl border hairline-rule p-7 editorial-card space-y-4">
+          <div class="inline-flex items-center px-3 py-1 rounded-lg bg-sand/70 text-evergreen text-[11px] uppercase tracking-wider font-semibold">
+            SOP &amp; Workflow Architecture
+          </div>
+          <h3 class="font-editorial text-2xl font-bold text-evergreen">Living Playbooks &amp; Shift Continuity</h3>
+          <p class="text-xs sm:text-sm text-charcoal/80 leading-relaxed">
+            Documenting repeatable workflows and tool guides so every agent handles escalations and handovers consistently.
+          </p>
+          <ul class="space-y-2.5 text-xs text-charcoal/85 pt-3 border-t hairline-rule">
+            <li class="flex items-start gap-2.5">
+              <span class="text-bronze font-bold">&#10003;</span>
+              <span>Clear triage gates separating instant replies from tracked operational tickets</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-bronze font-bold">&#10003;</span>
+              <span>Off-hours &amp; weekend communication protocols to protect property managers</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-bronze font-bold">&#10003;</span>
+              <span>Human-reviewed AI drafting guidelines with strict guest-data privacy boundaries</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Operational Tech Stack (17 Core MTR Tools) -->
+    <section id="stack" class="bg-sand/55 -mx-5 sm:-mx-8 lg:-mx-10 px-5 sm:px-8 lg:px-10 py-16 rounded-3xl border hairline-rule space-y-10">
+      <div class="max-w-2xl space-y-2.5">
+        <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-bronze">Operational Tech Stack</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-evergreen tracking-tight">
+          17 Core MTR &amp; Hospitality Tools
+        </h2>
+        <p class="text-sm text-charcoal/80 leading-relaxed">
+          Immediate working familiarity across PMS platforms, unified guest inboxes, OTAs, payment logs, and team tracking workspaces.
+        </p>
+      </div>
+
+      <div id="tools-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- Anonymized Case Studies -->
+    <section id="cases" class="space-y-10">
+      <div class="max-w-2xl space-y-2.5">
+        <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-bronze">Case Studies</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-evergreen tracking-tight">
+          Proven Operational Execution (Anonymized)
+        </h2>
+        <p class="text-sm text-charcoal/80 leading-relaxed">
+          Real operational challenges resolved across multi-building medium-term rental portfolios (200+ units across multiple properties and locations)&mdash;anonymized to protect client confidentiality.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+        <!-- Case 1 -->
+        <article class="bg-white/90 rounded-3xl border hairline-rule p-7 editorial-card flex flex-col justify-between space-y-6">
+          <div class="space-y-3.5">
+            <span class="inline-block px-3 py-1 rounded-full bg-sand text-evergreen text-[11px] font-semibold tracking-wide">
+              Calendar &amp; Extension Accuracy
+            </span>
+            <h3 class="font-editorial text-2xl font-bold text-evergreen leading-snug">
+              Eliminating Extension Overlaps Across 32+ Night Stays
+            </h3>
+            <p class="text-xs sm:text-sm text-charcoal/80 leading-relaxed">
+              Standardized night-by-night unit calendar checks in the PMS alongside external client inventory boards before quoting extension offers&mdash;catching mid-stay blocks early and coordinating seamless unit moves when required.
+            </p>
+          </div>
+          <div class="pt-4 border-t hairline-rule flex items-center justify-between text-xs">
+            <span class="text-charcoal/65 font-medium">Outcome</span>
+            <span class="text-evergreen font-bold">100% verified availability</span>
+          </div>
+        </article>
+
+        <!-- Case 2 -->
+        <article class="bg-white/90 rounded-3xl border hairline-rule p-7 editorial-card flex flex-col justify-between space-y-6">
+          <div class="space-y-3.5">
+            <span class="inline-block px-3 py-1 rounded-full bg-sage/40 text-evergreen text-[11px] font-semibold tracking-wide">
+              44-Listing Portfolio Audit &amp; OTA QA
+            </span>
+            <h3 class="font-editorial text-2xl font-bold text-evergreen leading-snug">
+              Aligning Listing Content, Access Notes &amp; OTA Parity
+            </h3>
+            <p class="text-xs sm:text-sm text-charcoal/80 leading-relaxed">
+              Completed a structured quality audit across 44 urban apartments (mainly on Booking.com and Airbnb) to reconcile amenities, parking/laundry notes, and check-in instructions between PMS records and OTA channels&mdash;cutting repetitive pre-arrival inquiries.
+            </p>
+          </div>
+          <div class="pt-4 border-t hairline-rule flex items-center justify-between text-xs">
+            <span class="text-charcoal/65 font-medium">Outcome</span>
+            <span class="text-evergreen font-bold">44 listings standardized</span>
+          </div>
+        </article>
+
+        <!-- Case 3 -->
+        <article class="bg-white/90 rounded-3xl border hairline-rule p-7 editorial-card flex flex-col justify-between space-y-6">
+          <div class="space-y-3.5">
+            <span class="inline-block px-3 py-1 rounded-full bg-sand/75 text-evergreen text-[11px] font-semibold tracking-wide">
+              Triage &amp; Weekend Protocol
+            </span>
+            <h3 class="font-editorial text-2xl font-bold text-evergreen leading-snug">
+              Protecting 95%+ CSAT Without Burning Out On-Site Teams
+            </h3>
+            <p class="text-xs sm:text-sm text-charcoal/80 leading-relaxed">
+              Implemented duplicate-check ticket hygiene, blocker ownership tags, and weekend urgency filters so urgent lockouts or leaks received immediate action while routine requests queued cleanly for Monday morning handovers.
+            </p>
+          </div>
+          <div class="pt-4 border-t hairline-rule flex items-center justify-between text-xs">
+            <span class="text-charcoal/65 font-medium">Outcome</span>
+            <span class="text-evergreen font-bold">95%+ CSAT maintained</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Original SOP & Workflow Architecture Showcase -->
+    <section id="playbook" class="space-y-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div class="max-w-2xl space-y-2.5">
+          <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-bronze">SOP &amp; Workflow Architecture</span>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-evergreen tracking-tight">
+            Sample Operations Playbook Framework
+          </h2>
+          <p class="text-sm text-charcoal/80 leading-relaxed">
+            An original 4-module documentation system demonstrating how I structure living SOPs and tool guides so multi-shift teams execute consistently.
+          </p>
+        </div>
+        <button type="button" onclick="openBlueprintModal()" class="self-start md:self-auto px-5 py-2.5 rounded-xl bg-evergreen text-ivory text-xs font-semibold tracking-wide hover:bg-evergreen/90 transition-colors">
+          Open Full Playbook Blueprint &rarr;
+        </button>
+      </div>
+
+      <div class="bg-white/95 rounded-3xl border hairline-rule p-6 sm:p-8 space-y-7">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+          <button type="button" data-module="triage" onclick="selectPlaybookModule('triage')" class="module-tab text-left p-4 rounded-2xl border text-xs font-semibold transition-all">
+            <div class="text-[10px] uppercase tracking-[0.14em] opacity-75">Module A</div>
+            <div class="mt-1 font-bold">Issue Triage &amp; Tracking</div>
+          </button>
+          <button type="button" data-module="continuity" onclick="selectPlaybookModule('continuity')" class="module-tab text-left p-4 rounded-2xl border text-xs font-semibold transition-all">
+            <div class="text-[10px] uppercase tracking-[0.14em] opacity-75">Module B</div>
+            <div class="mt-1 font-bold">Shift Continuity &amp; Off-Hours</div>
+          </button>
+          <button type="button" data-module="verification" onclick="selectPlaybookModule('verification')" class="module-tab text-left p-4 rounded-2xl border text-xs font-semibold transition-all">
+            <div class="text-[10px] uppercase tracking-[0.14em] opacity-75">Module C</div>
+            <div class="mt-1 font-bold">Calendar &amp; Payment Checks</div>
+          </button>
+          <button type="button" data-module="ai" onclick="selectPlaybookModule('ai')" class="module-tab text-left p-4 rounded-2xl border text-xs font-semibold transition-all">
+            <div class="text-[10px] uppercase tracking-[0.14em] opacity-75">Module D</div>
+            <div class="mt-1 font-bold">AI &amp; Data Privacy Rules</div>
+          </button>
+        </div>
+
+        <div id="module-detail-panel" class="grid grid-cols-1 lg:grid-cols-12 gap-7 pt-2">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Collaboration Section -->
+    <section id="contact" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Left Card -->
+      <div class="lg:col-span-5 bg-evergreen text-ivory rounded-3xl p-7 sm:p-9 space-y-6 border border-bronze/30">
+        <div class="space-y-3">
+          <span class="inline-block px-3 py-1 rounded-full bg-ivory/10 border border-bronze/40 text-sand text-[11px] uppercase tracking-[0.14em] font-medium">
+            Engagement &amp; Collaboration
+          </span>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-semibold tracking-tight leading-tight text-ivory">
+            Let's Discuss Your Guest Operations
+          </h2>
+          <p class="text-xs sm:text-sm text-sand/90 leading-relaxed">
+            Available for select, bounded medium-term rental guest support, reservations &amp; OTA listing support, listing QA audits, or SOP documentation projects. Schedule a quick 15-minute intro call or send a direct note.
+          </p>
+        </div>
+
+        <div class="space-y-3 text-xs text-sand/90 border-t border-ivory/15 pt-5">
+          <div class="flex items-start gap-2.5">
+            <span class="text-bronze font-bold">&#10003;</span>
+            <span><strong class="text-ivory">Direct Email:</strong> arrismalinay+cs@gmail.com</span>
+          </div>
+          <div class="flex items-start gap-2.5">
+            <span class="text-bronze font-bold">&#10003;</span>
+            <span><strong class="text-ivory">Intro Call:</strong> 15-minute workflow &amp; scope fit chat via Calendly</span>
+          </div>
+          <div class="flex items-start gap-2.5">
+            <span class="text-bronze font-bold">&#10003;</span>
+            <span><strong class="text-ivory">Confidentiality First:</strong> Strict NDA &amp; data-privacy discipline across all systems</span>
+          </div>
+        </div>
+
+        <div class="pt-1">
+          <button type="button" onclick="openBookingModal()" class="w-full py-3.5 px-5 rounded-xl bg-bronze hover:bg-bronze/90 text-ivory font-semibold text-xs uppercase tracking-[0.12em] transition-colors">
+            Book 15-Minute Discovery Call &rarr;
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Inquiry Form -->
+      <div class="lg:col-span-7 bg-white/95 rounded-3xl border hairline-rule p-7 sm:p-9 space-y-5">
+        <div class="space-y-1.5">
+          <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-evergreen">Send a Direct Message</h3>
+          <p class="text-xs text-charcoal/70">
+            Share your unit count, current PMS/inbox tools, or the workflow bottleneck you'd like help streamlining.
+          </p>
+        </div>
+
+        <form id="inquiry-form" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="inq-name" class="block text-xs font-semibold text-evergreen mb-1.5">Your Name *</label>
+              <input type="text" id="inq-name" name="name" required placeholder="Alex Morgan" class="w-full px-3.5 py-2.5 rounded-xl border border-charcoal/20 bg-ivory/40 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-bronze focus:border-bronze" />
+            </div>
+            <div>
+              <label for="inq-email" class="block text-xs font-semibold text-evergreen mb-1.5">Work Email *</label>
+              <input type="email" id="inq-email" name="email" required placeholder="alex@propertygroup.com" class="w-full px-3.5 py-2.5 rounded-xl border border-charcoal/20 bg-ivory/40 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-bronze focus:border-bronze" />
+            </div>
+          </div>
+
+          <div>
+            <label for="inq-scope" class="block text-xs font-semibold text-evergreen mb-1.5">Primary Focus</label>
+            <select id="inq-scope" name="scope" class="w-full px-3.5 py-2.5 rounded-xl border border-charcoal/20 bg-ivory/40 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-bronze focus:border-bronze">
+              <option value="Guest Inbox & Pre-Arrival Support">Guest Inbox &amp; Pre-Arrival Support</option>
+              <option value="SOP & Knowledge Base Documentation">SOP &amp; Knowledge Base Documentation</option>
+              <option value="Multi-Listing QA & Calendar Audits">Multi-Listing QA &amp; Calendar Audits</option>
+              <option value="General Operations Discussion">General Operations Discussion</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="inq-message" class="block text-xs font-semibold text-evergreen mb-1.5">Portfolio &amp; Workflow Details *</label>
+            <textarea id="inq-message" name="message" rows="4" required placeholder="Tell me briefly about your portfolio size, current PMS/inbox setup, and coverage goals..." class="w-full px-3.5 py-2.5 rounded-xl border border-charcoal/20 bg-ivory/40 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-bronze focus:border-bronze"></textarea>
+          </div>
+
+          <div id="form-status" class="hidden rounded-xl p-3.5 text-xs font-medium"></div>
+
+          <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 pt-2">
+            <button type="submit" id="submit-btn" class="px-6 py-3 rounded-xl bg-evergreen text-ivory font-semibold text-xs tracking-wide hover:bg-evergreen/90 transition-colors">
+              Send Message Directly
+            </button>
+            <a id="mailto-fallback-link" href="mailto:arrismalinay%2Bcs@gmail.com?subject=MTR%20Operations%20Inquiry" target="_top" class="inline-flex items-center justify-center px-5 py-3 rounded-xl border border-charcoal/25 text-evergreen font-semibold text-xs hover:bg-sand/50 transition-colors">
+              Open in Default Mail App
+            </a>
+            <button type="button" id="copy-email-btn" onclick="copyContactEmail()" class="px-5 py-3 rounded-xl border border-bronze/40 bg-sand/60 text-evergreen font-semibold text-xs hover:bg-sand transition-colors">
+              Copy Email (arrismalinay+cs@gmail.com)
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t hairline-rule bg-sand/45 py-10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-charcoal/75">
+      <p><strong class="text-evergreen font-semibold">Arris Malinay, LPT</strong> &mdash; Hospitality &amp; Guest Experience Support &bull; <em>Behind Every Seamless Stay.</em></p>
+      <p>All case studies &amp; playbook modules are anonymized operational demonstrations.</p>
+    </div>
+  </footer>
+
+  <!-- 15-Minute Discovery Call Modal -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-evergreen/70 backdrop-blur-sm p-4">
+    <div class="bg-ivory rounded-3xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-bronze/40 space-y-5">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span class="text-[11px] font-semibold uppercase tracking-[0.16em] text-bronze">Discovery Call</span>
+          <h3 class="font-editorial text-2xl font-bold text-evergreen mt-0.5">Book a 15-Minute Intro Chat</h3>
+        </div>
+        <button type="button" onclick="closeBookingModal()" class="p-1.5 rounded-xl text-charcoal/50 hover:text-evergreen hover:bg-sand/60">
+          &#10005;
+        </button>
+      </div>
+
+      <p class="text-xs sm:text-sm text-charcoal/85 leading-relaxed">
+        We'll review your property count, current guest inbox/PMS workflow, and whether my bounded support or SOP documentation scope fits your needs.
+      </p>
+
+      <div class="bg-sand/60 rounded-2xl p-4 border hairline-rule space-y-2 text-xs text-charcoal/85">
+        <div><strong class="text-evergreen">Format:</strong> 15-minute Google Meet / Zoom intro</div>
+        <div><strong class="text-evergreen">Direct Contact:</strong> arrismalinay+cs@gmail.com</div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-2.5 pt-1">
+        <a id="calendly-direct-link" href="https://calendly.com" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-3 px-4 rounded-xl bg-evergreen text-ivory font-semibold text-xs tracking-wide hover:bg-evergreen/90 transition-colors">
+          Continue to Calendly &rarr;
+        </a>
+        <button type="button" onclick="closeBookingModal(); document.getElementById('contact').scrollIntoView({behavior:'smooth'});" class="py-3 px-4 rounded-xl border border-charcoal/25 text-evergreen font-semibold text-xs hover:bg-sand/60 transition-colors">
+          Send Email Instead
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full Sample Playbook Blueprint Modal -->
+  <div id="blueprint-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-evergreen/70 backdrop-blur-sm p-4">
+    <div class="bg-ivory rounded-3xl max-w-2xl w-full max-h-[85vh] overflow-y-auto p-7 sm:p-8 shadow-2xl border border-bronze/40 space-y-6">
+      <div class="flex items-start justify-between gap-4 border-b hairline-rule pb-4">
+        <div>
+          <span class="text-[11px] font-semibold uppercase tracking-[0.16em] text-bronze">Original Operational Framework</span>
+          <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-evergreen mt-0.5">Living MTR Operations Playbook Blueprint</h3>
+        </div>
+        <button type="button" onclick="closeBlueprintModal()" class="p-1.5 rounded-xl text-charcoal/50 hover:text-evergreen hover:bg-sand/60">
+          &#10005;
+        </button>
+      </div>
+
+      <div class="space-y-4 text-xs sm:text-sm text-charcoal/85 leading-relaxed">
+        <p>
+          To keep fast-moving rental teams aligned across shifts, I separate documentation into three clean layers so agents always know <strong>what rule applies</strong>, <strong>where to click</strong>, and <strong>when to escalate</strong>:
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+          <div class="p-4 rounded-2xl bg-white/90 border hairline-rule">
+            <div class="font-bold text-evergreen text-xs">1. Guest Lifecycle Guides</div>
+            <p class="text-xs text-charcoal/80 mt-1.5">Pre-booking inquiries, pre-check-in verification, arrival-day confirmation, mid-stay extensions, and check-out follow-ups.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-white/90 border hairline-rule">
+            <div class="font-bold text-evergreen text-xs">2. Tool Click-Paths</div>
+            <p class="text-xs text-charcoal/80 mt-1.5">Exact steps for PMS availability checks, payment-log verification, unified inbox threads, and ticket hygiene.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-white/90 border hairline-rule">
+            <div class="font-bold text-evergreen text-xs">3. Escalation Matrix</div>
+            <p class="text-xs text-charcoal/80 mt-1.5">Clear weekday vs. weekend urgency boundaries, approved on-site contacts, and structured handover templates.</p>
+          </div>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-sand/75 border border-bronze/35 space-y-1.5">
+          <div class="font-bold text-evergreen text-xs uppercase tracking-wider">Core Quality Principle</div>
+          <p class="text-xs text-charcoal">
+            "Chat is for real-time visibility; the ticket tracker is the single source of truth. Never mark a handoff item complete until both the property-side action and guest confirmation are verified."
+          </p>
+        </div>
+      </div>
+
+      <div class="flex justify-end pt-2 border-t hairline-rule">
+        <button type="button" onclick="closeBlueprintModal()" class="px-5 py-2.5 rounded-xl bg-evergreen text-ivory text-xs font-semibold hover:bg-evergreen/90 transition-colors">
+          Close Blueprint
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Logic -->
+  <script>
+    // 1. Central Configuration
+    const PORTFOLIO_CONFIG = {
+      contactEmail: "arrismalinay+cs@gmail.com",
+      bookingUrl: "https://calendly.com"
+    };
+
+    document.getElementById('calendly-direct-link').href = PORTFOLIO_CONFIG.bookingUrl;
+
+    // 2. Local Video Check (Displays clean placeholder until intro.mp4 is uploaded)
+    const introVideo = document.getElementById('intro-video-player');
+    const videoPlaceholder = document.getElementById('video-placeholder');
+    introVideo.addEventListener('loadeddata', () => {
+      videoPlaceholder.classList.add('hidden');
+      introVideo.classList.remove('hidden');
+    });
+
+    // 3. 17 Core MTR Tools
+    const TOOL_CATEGORIES = [
+      {
+        title: "Property Management & Channel Distribution",
+        subtitle: "Reservations, multi-unit calendars & OTA sync",
+        tools: [
+          { name: "Hospiria", role: "Core PMS & Payment Logs", domain: "hospiria.com", bg: "#1d4ed8", code: "HP" },
+          { name: "Guesty", role: "PMS & Multi-Channel Ops", domain: "guesty.com", bg: "#00B894", code: "GY" },
+          { name: "Rentals United", role: "Channel Manager Sync", domain: "rentalsunited.com", bg: "#1e40af", code: "RU" },
+          { name: "Airbnb", role: "Primary OTA & AirCover", domain: "airbnb.com", bg: "#e11d48", code: "AB" },
+          { name: "Booking.com", role: "Extranet & VCC Stays", domain: "booking.com", bg: "#1e3a8a", code: "BK" },
+          { name: "Vrbo", role: "Extended Vacation Channel", domain: "vrbo.com", bg: "#0369a1", code: "VR" },
+          { name: "Blueground", role: "Furnished 30+ Night Channel", domain: "theblueground.com", bg: "#111827", code: "BG" }
+        ]
+      },
+      {
+        title: "Unified Guest Inbox & Voice Support",
+        subtitle: "Multi-channel messaging, SLAs & verification calls",
+        tools: [
+          { name: "AXP (Alliants)", role: "Unified Guest Inbox", domain: "alliants.com", bg: "#4338ca", code: "AX" },
+          { name: "Quo (OpenPhone)", role: "Guest/PM Calls & 2FA", domain: "openphone.com", bg: "#0f172a", code: "QO" },
+          { name: "WhatsApp", role: "On-Site & Property Group Chats", domain: "whatsapp.com", bg: "#15803d", code: "WA" },
+          { name: "Reservations Email", role: "Escalation & Inbox Triage", domain: "google.com", bg: "#b91c1c", code: "EM" }
+        ]
+      },
+      {
+        title: "Task Tracking, Handovers & Documentation",
+        subtitle: "Ticket hygiene, shift continuity & living SOPs",
+        tools: [
+          { name: "ClickUp", role: "Escalation Tracker & SOP Wiki", domain: "clickup.com", bg: "#7c3aed", code: "CU" },
+          { name: "Slack", role: "Shift Handovers & Urgent Alerts", domain: "slack.com", bg: "#4a154b", code: "SL" },
+          { name: "Monday.com", role: "Inventory & Board Sync", domain: "monday.com", bg: "#e11d48", code: "MD" },
+          { name: "Google Workspace", role: "Trackers, Audits & Docs", domain: "workspace.google.com", bg: "#2563eb", code: "GW" }
+        ]
+      },
+      {
+        title: "Payments & Listing Performance Visibility",
+        subtitle: "Invoice verification & listing optimization checks",
+        tools: [
+          { name: "Stripe", role: "VCC Charges & Invoices", domain: "stripe.com", bg: "#4f46e5", code: "ST" },
+          { name: "Rankbreeze & PriceLabs", role: "Listing Visibility & Rate Checks", domain: "pricelabs.co", bg: "#0284c7", code: "RP" }
+        ]
+      }
+    ];
+
+    function renderToolsGrid() {
+      const container = document.getElementById('tools-grid');
+      container.innerHTML = TOOL_CATEGORIES.map(cat => `
+        <div class="bg-ivory/95 rounded-3xl border hairline-rule p-6 space-y-4">
+          <div class="border-b hairline-rule pb-3">
+            <h3 class="font-editorial text-xl font-bold text-evergreen">${cat.title}</h3>
+            <p class="text-xs text-charcoal/70 mt-0.5">${cat.subtitle}</p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            ${cat.tools.map(t => `
+              <div class="flex items-center gap-3 p-2.5 rounded-2xl border border-charcoal/10 bg-white/85">
+                <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 overflow-hidden" style="background-color: ${t.bg};">
+                  <img
+                    src="https://www.google.com/s2/favicons?domain=${t.domain}&sz=64"
+                    alt="${t.name} logo"
+                    class="w-5 h-5 object-contain rounded"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <span style="display:none;" class="text-white font-bold text-xs tracking-wider">${t.code}</span>
+                </div>
+                <div class="min-w-0">
+                  <div class="text-xs font-semibold text-evergreen truncate">${t.name}</div>
+                  <div class="text-[11px] text-charcoal/70 truncate">${t.role}</div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+    renderToolsGrid();
+
+    // 4. Interactive Playbook Modules
+    const PLAYBOOK_MODULES = {
+      triage: {
+        badge: "Module A · Single-Pass vs. Tracked Triage",
+        title: "Preventing Dropped Guest Requests Across Shifts",
+        summary: "Every incoming guest message passes a simple gate: if it is answered completely in one reply with zero pending follow-up, no ticket is needed. Anything requiring property input, payment tracking, or a future check stays open in the tracker until both sides confirm.",
+        rules: [
+          "Search by guest name and unit before opening a new ticket to prevent split histories.",
+          "Separate the initial problem summary (task body) from chronological updates (comments).",
+          "Always tag the exact current blocker (Guest, Property Team, OTA, or Internal Lead) and specific next step."
+        ],
+        exampleTitle: "Sample Ticket Standard",
+        exampleItems: [
+          { label: "Naming Format", value: "Issue Category - Guest Name - Unit" },
+          { label: "Closing Gate", value: "Property action confirmed + guest updated + wait window complete" },
+          { label: "Unpaid Invoices", value: "Never auto-closed on silence; escalated for review" }
+        ]
+      },
+      continuity: {
+        badge: "Module B · Shift Handovers & Off-Hours Boundaries",
+        title: "Clean Shift Handoffs & Weekend Escalation Discipline",
+        summary: "End-of-shift notes reflect verified reality—not planned intentions—while weekend rules protect on-site teams from non-urgent pings without letting guest requests slip.",
+        rules: [
+          "Sync every open ticket status before posting the end-of-shift summary.",
+          "Escalate genuine weekend emergencies (lockouts, active leaks, HVAC/Wi-Fi outages) immediately.",
+          "Queue non-urgent weekend requests and send Friday pre-arrival reminders for weekend check-ins."
+        ],
+        exampleTitle: "Weekend Decision Matrix",
+        exampleItems: [
+          { label: "Urgent Safety / Access", value: "Immediate escalation via approved property protocol" },
+          { label: "Routine Add-Ons / Extensions", value: "Ticketed + queued for Monday 8:00 AM handover" },
+          { label: "48h Pre-Arrival Check", value: "Sent Friday morning when arrival falls on Sat/Sun" }
+        ]
+      },
+      verification: {
+        badge: "Module C · Pre-Confirmation Verification",
+        title: "Double-Checking Calendars & Cleared Payments First",
+        summary: "Never promise an extension or release access codes on assumptions. Every date change and payment check follows a two-step verification rule.",
+        rules: [
+          "Inspect every individual night on the unit's full yearly calendar—not just a multi-calendar summary.",
+          "Reconcile PMS availability against external property inventory sheets before quoting extensions.",
+          "Verify cleared payment status, timestamp, and transaction reference rather than pending payment records."
+        ],
+        exampleTitle: "Pre-Confirmation Checklist",
+        exampleItems: [
+          { label: "Calendar Check", value: "All requested nights free + zero external board conflicts" },
+          { label: "Payment Check", value: "Succeeded status + cleared timestamp + matching total" },
+          { label: "Arrival-Day Check", value: "Morning confirmation that check-in instructions arrived" }
+        ]
+      },
+      ai: {
+        badge: "Module D · Controlled AI & Data Privacy",
+        title: "Fast Drafting with Strict Human & Privacy Guardrails",
+        summary: "AI tools speed up message drafting and listing copy reviews, while strict privacy boundaries ensure guest details and operational rules stay protected.",
+        rules: [
+          "Never paste payment card details, door codes, government IDs, or personal phone numbers into prompts.",
+          "Review every AI-assisted draft against approved brand tone and SOP rules before sending.",
+          "SOP policies always override AI suggestions—never offer unapproved discounts or exceptions."
+        ],
+        exampleTitle: "Privacy & Quality Guardrails",
+        exampleItems: [
+          { label: "Workspace Boundary", value: "Approved company accounts only; zero sensitive PII" },
+          { label: "Human-in-the-Loop", value: "100% agent review prior to guest or property delivery" },
+          { label: "Policy Authority", value: "Written SOPs govern all pricing and exception rules" }
+        ]
+      }
+    };
+
+    function selectPlaybookModule(key) {
+      const mod = PLAYBOOK_MODULES[key];
+      if (!mod) return;
+
+      document.querySelectorAll('.module-tab').forEach(btn => {
+        const isActive = btn.getAttribute('data-module') === key;
+        btn.className = isActive
+          ? "module-tab text-left p-4 rounded-2xl border border-evergreen bg-evergreen text-ivory text-xs font-semibold transition-all"
+          : "module-tab text-left p-4 rounded-2xl border border-charcoal/15 bg-ivory/70 text-charcoal/80 hover:bg-sand/60 text-xs font-semibold transition-all";
+      });
+
+      const panel = document.getElementById('module-detail-panel');
+      panel.innerHTML = `
+        <div class="lg:col-span-7 space-y-4">
+          <span class="inline-block px-3 py-1 rounded-full bg-sand text-evergreen text-[11px] font-semibold tracking-wide">
+            ${mod.badge}
+          </span>
+          <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-evergreen">${mod.title}</h3>
+          <p class="text-xs sm:text-sm text-charcoal/80 leading-relaxed">${mod.summary}</p>
+          <ul class="space-y-2.5 pt-1">
+            ${mod.rules.map(rule => `
+              <li class="flex items-start gap-2.5 text-xs sm:text-sm text-charcoal/85">
+                <span class="w-5 h-5 rounded-full bg-sand text-evergreen border border-bronze/35 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">&#10003;</span>
+                <span>${rule}</span>
+              </li>
+            `).join('')}
+          </ul>
+        </div>
+        <div class="lg:col-span-5 bg-sand/55 rounded-2xl border hairline-rule p-5 space-y-3.5 self-center">
+          <div class="text-[11px] font-semibold uppercase tracking-[0.14em] text-evergreen">${mod.exampleTitle}</div>
+          <div class="space-y-3">
+            ${mod.exampleItems.map(item => `
+              <div class="bg-white/95 rounded-xl p-3.5 border hairline-rule">
+                <div class="text-[10px] font-semibold text-bronze uppercase tracking-wider">${item.label}</div>
+                <div class="text-xs font-semibold text-evergreen mt-0.5">${item.value}</div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // 5. Modal Controls
+    function openBookingModal() {
+      const modal = document.getElementById('booking-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeBookingModal() {
+      const modal = document.getElementById('booking-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function openBlueprintModal() {
+      const modal = document.getElementById('blueprint-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeBlueprintModal() {
+      const modal = document.getElementById('blueprint-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    ['booking-modal', 'blueprint-modal'].forEach(id => {
+      document.getElementById(id).addEventListener('click', (e) => {
+        if (e.target.id === id) {
+          e.target.classList.add('hidden');
+          e.target.classList.remove('flex');
+        }
+      });
+    });
+
+    // 6. Direct Inquiry Form, Mailto Sync & Clipboard Fallback
+    const inquiryForm = document.getElementById('inquiry-form');
+    const formStatus = document.getElementById('form-status');
+    const mailtoFallbackLink = document.getElementById('mailto-fallback-link');
+
+    function updateMailtoHref() {
+      const name = document.getElementById('inq-name').value.trim() || "Client";
+      const email = document.getElementById('inq-email').value.trim();
+      const msg = document.getElementById('inq-message').value.trim();
+      const subject = encodeURIComponent(`MTR Operations Inquiry from ${name}`);
+      const bodyText = `Name: ${name}${email ? `\nReply Email: ${email}` : ''}\n\nMessage:\n${msg}`;
+      mailtoFallbackLink.href = `mailto:${encodeURIComponent(PORTFOLIO_CONFIG.contactEmail)}?subject=${subject}&body=${encodeURIComponent(bodyText)}`;
+    }
+
+    ['inq-name', 'inq-email', 'inq-message'].forEach(id => {
+      document.getElementById(id).addEventListener('input', updateMailtoHref);
+    });
+    updateMailtoHref();
+
+    function copyContactEmail() {
+      const tempInput = document.createElement('textarea');
+      tempInput.value = PORTFOLIO_CONFIG.contactEmail;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+
+      const copyBtn = document.getElementById('copy-email-btn');
+      copyBtn.textContent = '✓ Copied arrismalinay+cs@gmail.com';
+      setTimeout(() => {
+        copyBtn.textContent = `Copy Email (${PORTFOLIO_CONFIG.contactEmail})`;
+      }, 2500);
+    }
+
+    inquiryForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const submitBtn = document.getElementById('submit-btn');
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Sending Message...";
+
+      const isHostedHttp = window.location.protocol === 'http:' || window.location.protocol === 'https:';
+      if (!isHostedHttp) {
+        formStatus.className = "rounded-xl p-3.5 text-xs font-medium bg-sand text-evergreen border border-bronze/40";
+        formStatus.innerHTML = `Direct form delivery requires a live web URL (such as GitHub Pages). For now, use <strong>"Open in Default Mail App"</strong> or <strong>"Copy Email"</strong> to send to <strong>${PORTFOLIO_CONFIG.contactEmail}</strong>.`;
+        formStatus.classList.remove('hidden');
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Send Message Directly";
+        return;
+      }
+
+      const formData = new FormData(inquiryForm);
+      formData.append('_subject', `New Portfolio Inquiry from ${document.getElementById('inq-name').value || 'Client'}`);
+      formData.append('_captcha', 'false');
+
+      try {
+        const res = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(PORTFOLIO_CONFIG.contactEmail)}`, {
+          method: "POST",
+          headers: { 'Accept': 'application/json' },
+          body: formData
+        });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data.success !== "false") {
+          formStatus.className = "rounded-xl p-3.5 text-xs font-medium bg-sage/40 text-evergreen border border-evergreen/25";
+          formStatus.innerHTML = `✓ Submitted! <strong>First-time setup note:</strong> Check <strong>${PORTFOLIO_CONFIG.contactEmail}</strong> (including Spam/Updates) for a one-time activation email from FormSubmit so future messages forward automatically.`;
+          formStatus.classList.remove('hidden');
+          inquiryForm.reset();
+          updateMailtoHref();
+        } else {
+          throw new Error(data.message || "Submission error");
+        }
+      } catch (err) {
+        formStatus.className = "rounded-xl p-3.5 text-xs font-medium bg-sand text-evergreen border border-bronze/40";
+        formStatus.innerHTML = `Preview sandboxes can block external form relays. Please use <strong>"Open in Default Mail App"</strong> or <strong>"Copy Email"</strong> to message <strong>${PORTFOLIO_CONFIG.contactEmail}</strong> directly.`;
+        formStatus.classList.remove('hidden');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Send Message Directly";
+      }
+    });
+
+    // Initial Render
+    selectPlaybookModule('triage');
+  </script>
+</body>
+</html>
